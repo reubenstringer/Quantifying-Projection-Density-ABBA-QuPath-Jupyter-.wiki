@@ -7,10 +7,6 @@ For a detailed explanation of ABBA & QuPath installation and coronal section ali
 
 ---
 
-**Briefly:**
-
----
-
 ## ABBA Installation Methods
 
 ### 1. Windows Installer
@@ -54,7 +50,63 @@ For a detailed explanation of ABBA & QuPath installation and coronal section ali
 ---
 
 
- 
+ ## Step X: Creating a Compatible QuPath Project
+
+> **Warning:** Do not modify the images in the project once they have been opened and used in ABBA. Changing the images may cause ABBA to function improperly.
+
+> **Hint:** Using a QuPath project is the preferred method for working with ABBA, as it greatly simplifies downstream processing.
+
+---
+
+### Dataset Requirements
+
+- ABBA expects a set of brain slices from a **single animal**.  
+  - For multiple animals, create a separate QuPath project per animal.  
+  - Combining animals in one project reduces flexibility for setting individual cutting angles.
+
+---
+
+### Supported Image Formats
+
+- Any format supported by Bio-Formats  
+- Data streamed from an OMERO server  
+- XML-defined BigDataViewer datasets  
+- A QuPath project (uses Bio-Formats and OMERO under the hood)  
+
+> **Note:** Review pyramidal file format requirements to ensure compatibility.
+
+---
+
+### Setting Up a QuPath Project
+
+1. **Create a new project**  
+   - Drag an empty folder into QuPath’s main window.  
+2. **Import your images**  
+   - Drag & drop `.tif` or other supported files into the project.  
+3. **Use Bio-Formats builder**  
+   - When prompted, select **Bio-Formats** and click **Import**.
+
+> **Note:**  
+> - To work with OMERO images, install the **OMERO-RAW** extension:  
+>   `Extensions → OMERO-RAW → Browse server…`  
+> - Import directly from your OMERO server as needed.
+
+---
+
+> **Warning:**  
+> Ensure all images are correctly calibrated (e.g., microns or millimeters).  
+> In QuPath’s **Image** tab, verify the physical unit. If it’s set to pixels, adjust the pixel size **before** running ABBA, or images will be scaled incorrectly.
+
+---
+
+> **Tip:**  
+> Once imported, you can leave QuPath open and proceed with the rest of the ABBA workflow.
+
+---
+
+> **Tip:**  
+> For containerized deployments, consider using minimal images (e.g., Minimus) to reduce attack surface.  
+
 
 
 
