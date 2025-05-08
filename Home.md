@@ -24,10 +24,10 @@ This protocol wiki is designed to help student in **automating** brain-wide proj
 
 ## Protocol Steps
  
-1. [Step 1: Install ABBA & QuPath and Align Coronal Slices](Step 1-ABBA-Installation)  
-2. [Step 2: Quantify Density in QuPath (Groovy)](Step 2-Quantify-Density)  
-3. [Step 3: Analyze & Plot (Python)](Step 3-Python-Analysis)
+1. [Step 1: Install ABBA & QuPath and Align Coronal Slices](Step1-ABBA-Installation)  
+2. [Step 2: Quantify Density in QuPath (Groovy)](Step2-Quantify-Density)  
+3. [Step 3: Analyze & Plot (Python)](Step3-Python-Analysis)
 
 ---
 
-**[Get Started →](Step 1-ABBA-Installation))** 
+**[Get Started →](Step1-ABBA-Installation))** 
